@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/*.sqlite
+data/llm-config.json
+data/batch-runs/
+*.log
+*.out
+*.tgz
+*.tsbuildinfo
